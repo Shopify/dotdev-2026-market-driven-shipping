@@ -1,3 +1,6 @@
+> **This repository is no longer maintained.** It has been archived and receives no updates or security fixes.
+> Retired as part of Shopify's open source cleanup: https://cyber-code-red-oss-burndown.quick.shopify.io/
+
 # Build for Market-Driven Shipping — App-owned rates
 
 The hands-on exercise for the DotDev 2026 session **Build for Market-Driven Shipping**.
